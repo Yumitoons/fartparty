@@ -40,6 +40,9 @@ h3 { font-size: 22px; }
 .hero .sub { color: var(--muted); font-weight: 600; max-width: 640px; margin: 12px auto 0; }
 .cta { display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; padding: 16px 30px; border-radius: 999px; background: var(--yellow); color: #1b1030; font-family: 'Bungee'; font-size: 20px; text-decoration: none; box-shadow: 0 6px 0 #b8901a, 0 14px 30px #0007; }
 .cta small { font-family: 'Baloo 2'; font-weight: 800; font-size: 15px; opacity: .75; }
+a.cta { transition: transform .12s, box-shadow .12s; }
+a.cta:hover { transform: translateY(-2px); box-shadow: 0 8px 0 #b8901a, 0 18px 34px #0008; }
+a.cta:active { transform: translateY(4px); box-shadow: 0 2px 0 #b8901a, 0 8px 20px #0007; }
 .floaty { position: absolute; width: 86px; opacity: .95; animation: bob 4s ease-in-out infinite; }
 .floaty.l { left: 4%; top: 120px; animation-delay: -1s; }
 .floaty.r { right: 4%; top: 260px; width: 74px; animation-delay: -2.2s; }
